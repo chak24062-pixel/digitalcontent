@@ -1,5 +1,5 @@
 const colors = {
-  primary: "#8B5CF6",      // メインカラー：紫
+  primary: "#9d7de6",      // メインカラー：紫
   secondary: "#60A5FA",    // サブカラー：青
   background: "#FFFFFF",  // 背景
   surface: "#F8F7FC",     // カードなどの背景
