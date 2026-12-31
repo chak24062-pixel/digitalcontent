@@ -6,8 +6,7 @@ import {
   TouchableOpacity,
   StyleSheet,
 } from "react-native";
-import { COLORS } from "../constants/colors";
-
+import colors from "../constants/colors";
 export default function Header({
   title,
   onBack,
@@ -44,7 +43,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "space-between",
     paddingHorizontal: 16,
-    backgroundColor: COLORS.background,
+    backgroundColor: colors.background,
   },
   side: {
     width: 70,
@@ -55,14 +54,14 @@ const styles = StyleSheet.create({
   title: {
     fontSize: 18,
     fontWeight: "bold",
-    color: COLORS.primary,
+    color: colors.primary,
   },
   backText: {
     fontSize: 15,
-    color: COLORS.primary,
+    color: colors.primary,
   },
   rightText: {
     fontSize: 15,
-    color: COLORS.secondary,
+    color: colors.secondary,
   },
 });
