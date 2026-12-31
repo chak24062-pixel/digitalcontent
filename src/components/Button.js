@@ -6,7 +6,7 @@ import {
   StyleSheet,
   ActivityIndicator,
 } from "react-native";
-import { COLORS } from "../constants/colors";
+import colors from "../constants/colors";
 
 export default function Button({
   title,
@@ -39,7 +39,7 @@ export default function Button({
 
 const styles = StyleSheet.create({
   button: {
-    backgroundColor: COLORS.primary,
+    backgroundColor: colors.primary,
     paddingVertical: 14,
     paddingHorizontal: 24,
     borderRadius: 12,
@@ -47,7 +47,7 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   secondaryButton: {
-    backgroundColor: COLORS.secondary,
+    backgroundColor: colors.secondary,
   },
   disabledButton: {
     opacity: 0.5,
